@@ -1,0 +1,84 @@
+.logincontainer {
+  margin: auto;
+  margin-top: 200px;
+  width: 200px;
+  height: 300px;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 30px; */
+  justify-content: center;
+  align-items: center;
+}
+
+.Home {
+  font-size: 50px;
+
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.forhome {
+  width: 300px;
+  height: 100px;
+  font-size: 30px;
+}
+
+.texts > h3 {
+  cursor: pointer;
+}
+
+.Navtexts > h2 {
+  cursor: pointer;
+}
+
+.signupcontainer {
+  margin: auto;
+  margin-top: 200px;
+  width: 200px;
+  height: 300px;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 30px; */
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  width: 400px;
+  height: 100px;
+}
+
+button {
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Red border for invalid inputs */
+.input-error {
+  border: 2px solid red;
+  outline: none;
+}
+
+/* Red text for error messages */
+.error-text {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+.userdetails > h1 {
+  font-size: 30px;
+}
+
+.userdetails > p {
+  font-size: 15px;
+}
